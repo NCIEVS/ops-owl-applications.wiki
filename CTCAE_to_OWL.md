@@ -1,0 +1,1 @@
+This application was written to convert the Common Terminology Criteria for Adverse Events ( [CTCAE] (https://ctep.cancer.gov/protocoldevelopment/electronic_applications/ctc.htm) )4.0 Excel sheet into a format capable of being loaded into LexEVS. 
