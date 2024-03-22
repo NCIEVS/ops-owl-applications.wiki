@@ -4,7 +4,7 @@ ops-owl-applications are various tools for altering, examining and reformatting 
 
 A set of applications, written in Java 8, used for the processing and QA of NCI Thesaurus (NCIt) OWL export.  
 
-CTCAE_to_OWL - takes a spreadsheet provided by CTCAE and converts it into OWL format
+[CTCAE_to_OWL](https://github.com/NCIEVS/ops-owl-applications/wiki/CTCAE_to_OWL) - takes a spreadsheet provided by CTCAE and converts it into OWL format
 
 Extract Branches - separates the NCI Thesaurus into each of its disjoint branches
 
