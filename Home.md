@@ -16,7 +16,7 @@ GenerateOWLAPIInferred - classifies the asserted NCIt and generates a new OWL fi
 
 HGNCtoOWL - takes the csv export from the HUGO HGNC website and converts it to OWL
 
-nci-curator - Analyzes and detects issues and inconsistencies in the NCI Thesaurus
+[nci-curator](https://github.com/NCIEVS/ops-owl-applications/wiki/nci%E2%80%90curator) - Analyzes and detects issues and inconsistencies in the NCI Thesaurus
 
 OWLCompare - Allows users to take a list of codes and pull the concepts from NCIt as a report
 
