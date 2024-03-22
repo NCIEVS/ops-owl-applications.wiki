@@ -22,7 +22,7 @@ OWLDiff - Outputs the delta of two OWL files
 
 OWLDisjoint - Reapplies disjoint assertions that might have been removed by OWLAPI
 
-OWLKb - extension of OWLAPI that applies NCIt specific business rules.  This extension is used by most of the other NCIt processing programs
+[OWLKb](https://github.com/NCIEVS/ops-owl-applications/wiki/OWLKb) - extension of OWLAPI that applies NCIt specific business rules.  This extension is used by most of the other NCIt processing programs
 
 OWLScrubber - removes internal use only properties and editor identities from NCIt
 
